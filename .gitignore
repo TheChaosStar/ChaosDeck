@@ -361,3 +361,17 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# --- Règles spécifiques ChaosDeck (Linux / ARM64 / Données) ---
+*.o
+*.out
+*.exe
+*.so
+*.a
+*.dll
+*.dylib
+.vscode/
+*.db
+.DS_Store
+Thumbs.db
+*~
