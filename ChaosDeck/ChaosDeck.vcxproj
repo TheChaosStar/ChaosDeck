@@ -1,0 +1,324 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>18.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{bcf84f10-afa1-45a7-919a-43d2f9ed8ab6}</ProjectGuid>
+    <RootNamespace>ChaosDeck</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <Manifest>
+      <EnableSegmentHeap>true</EnableSegmentHeap>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <Manifest>
+      <EnableSegmentHeap>true</EnableSegmentHeap>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <Manifest>
+      <EnableSegmentHeap>true</EnableSegmentHeap>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <Manifest>
+      <EnableSegmentHeap>true</EnableSegmentHeap>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="src\core\Application.cpp" />
+    <ClCompile Include="src\core\InputManager.cpp" />
+    <ClCompile Include="src\core\SoundManager.cpp" />
+    <ClCompile Include="src\main.cpp" />
+    <ClCompile Include="src\system\CoreDownloader.cpp" />
+    <ClCompile Include="src\system\LibraryManager.cpp" />
+    <ClCompile Include="src\system\ProfileManager.cpp" />
+    <ClCompile Include="src\system\SystemMonitor.cpp" />
+    <ClCompile Include="src\ui\screens\DashboardScreen.cpp" />
+    <ClCompile Include="src\ui\screens\InGameOverlay.cpp" />
+    <ClCompile Include="src\ui\screens\ProfileScreen.cpp" />
+    <ClCompile Include="src\ui\screens\SettingsScreen.cpp" />
+    <ClCompile Include="src\ui\screens\StoreScreen.cpp" />
+    <ClCompile Include="src\ui\UIRenderer.cpp" />
+    <ClCompile Include="src\ui\widgets\ButtonHintWidget.cpp" />
+    <ClCompile Include="src\ui\widgets\CarouselWidget.cpp" />
+    <ClCompile Include="src\ui\widgets\DockWidget.cpp" />
+    <ClCompile Include="src\ui\widgets\TopBarWidget.cpp" />
+    <ClCompile Include="src\ui\widgets\VirtualKeyboard.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\core\Application.h" />
+    <ClInclude Include="src\core\InputManager.h" />
+    <ClInclude Include="src\core\SoundManager.h" />
+    <ClInclude Include="src\models\AppTheme.h" />
+    <ClInclude Include="src\models\CoreItem.h" />
+    <ClInclude Include="src\models\GameEntry.h" />
+    <ClInclude Include="src\models\StoreItem.h" />
+    <ClInclude Include="src\models\UserProfile.h" />
+    <ClInclude Include="src\system\CoreDownloader.h" />
+    <ClInclude Include="src\system\LibraryManager.h" />
+    <ClInclude Include="src\system\ProfileManager.h" />
+    <ClInclude Include="src\system\SystemMonitor.h" />
+    <ClInclude Include="src\system\SystemPaths.h" />
+    <ClInclude Include="src\ui\screens\DashboardScreen.h" />
+    <ClInclude Include="src\ui\screens\InGameOverlay.h" />
+    <ClInclude Include="src\ui\screens\ProfileScreen.h" />
+    <ClInclude Include="src\ui\screens\SettingsScreen.h" />
+    <ClInclude Include="src\ui\screens\StoreScreen.h" />
+    <ClInclude Include="src\ui\UIRenderer.h" />
+    <ClInclude Include="src\ui\widgets\ButtonHintWidget.h" />
+    <ClInclude Include="src\ui\widgets\CarouselWidget.h" />
+    <ClInclude Include="src\ui\widgets\DockWidget.h" />
+    <ClInclude Include="src\ui\widgets\TopBarWidget.h" />
+    <ClInclude Include="src\ui\widgets\VirtualKeyboard.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <Media Include="assets\sfx\back.wav">
+      <DeploymentContent>true</DeploymentContent>
+    </Media>
+    <Media Include="assets\sfx\cartridge_in.wav">
+      <DeploymentContent>true</DeploymentContent>
+    </Media>
+    <Media Include="assets\sfx\cartridge_out.wav">
+      <DeploymentContent>true</DeploymentContent>
+    </Media>
+    <Media Include="assets\sfx\error.wav">
+      <DeploymentContent>true</DeploymentContent>
+    </Media>
+    <Media Include="assets\sfx\move.wav">
+      <DeploymentContent>true</DeploymentContent>
+    </Media>
+    <Media Include="assets\sfx\select.wav">
+      <DeploymentContent>true</DeploymentContent>
+    </Media>
+    <Media Include="assets\sfx\shutdown.wav">
+      <DeploymentContent>true</DeploymentContent>
+    </Media>
+    <Media Include="assets\sfx\startup.wav">
+      <DeploymentContent>true</DeploymentContent>
+    </Media>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="assets\buttons\btn_a.png">
+      <DeploymentContent>true</DeploymentContent>
+    </Image>
+    <Image Include="assets\buttons\btn_b.png">
+      <DeploymentContent>true</DeploymentContent>
+    </Image>
+    <Image Include="assets\buttons\btn_lb.png">
+      <DeploymentContent>true</DeploymentContent>
+    </Image>
+    <Image Include="assets\buttons\btn_ls.png">
+      <DeploymentContent>true</DeploymentContent>
+    </Image>
+    <Image Include="assets\buttons\btn_lt.png">
+      <DeploymentContent>true</DeploymentContent>
+    </Image>
+    <Image Include="assets\buttons\btn_menu.png">
+      <DeploymentContent>true</DeploymentContent>
+    </Image>
+    <Image Include="assets\buttons\btn_rb.png">
+      <DeploymentContent>true</DeploymentContent>
+    </Image>
+    <Image Include="assets\buttons\btn_rs.png">
+      <DeploymentContent>true</DeploymentContent>
+    </Image>
+    <Image Include="assets\buttons\btn_rt.png">
+      <DeploymentContent>true</DeploymentContent>
+    </Image>
+    <Image Include="assets\buttons\btn_select.png">
+      <DeploymentContent>true</DeploymentContent>
+    </Image>
+    <Image Include="assets\buttons\btn_share.png">
+      <DeploymentContent>true</DeploymentContent>
+    </Image>
+    <Image Include="assets\buttons\btn_start.png">
+      <DeploymentContent>true</DeploymentContent>
+    </Image>
+    <Image Include="assets\buttons\btn_x.png">
+      <DeploymentContent>true</DeploymentContent>
+    </Image>
+    <Image Include="assets\buttons\btn_y.png">
+      <DeploymentContent>true</DeploymentContent>
+    </Image>
+    <Image Include="assets\buttons\d-pad_all.png">
+      <DeploymentContent>true</DeploymentContent>
+    </Image>
+    <Image Include="assets\buttons\d-pad_down.png">
+      <DeploymentContent>true</DeploymentContent>
+    </Image>
+    <Image Include="assets\buttons\d-pad_left-right.png">
+      <DeploymentContent>true</DeploymentContent>
+    </Image>
+    <Image Include="assets\buttons\d-pad_left.png">
+      <DeploymentContent>true</DeploymentContent>
+    </Image>
+    <Image Include="assets\buttons\d-pad_right.png">
+      <DeploymentContent>true</DeploymentContent>
+    </Image>
+    <Image Include="assets\buttons\d-pad_up-down.png">
+      <DeploymentContent>true</DeploymentContent>
+    </Image>
+    <Image Include="assets\buttons\d-pad_up.png">
+      <DeploymentContent>true</DeploymentContent>
+    </Image>
+    <Image Include="assets\icons\cpu.png">
+      <DeploymentContent>true</DeploymentContent>
+    </Image>
+    <Image Include="assets\icons\device-sd-card.png">
+      <DeploymentContent>true</DeploymentContent>
+    </Image>
+    <Image Include="assets\icons\hard-drive.png">
+      <DeploymentContent>true</DeploymentContent>
+    </Image>
+    <Image Include="assets\icons\headphones.png">
+      <DeploymentContent>true</DeploymentContent>
+    </Image>
+    <Image Include="assets\icons\info.png">
+      <DeploymentContent>true</DeploymentContent>
+    </Image>
+    <Image Include="assets\icons\monitor.png">
+      <DeploymentContent>true</DeploymentContent>
+    </Image>
+    <Image Include="assets\icons\palette.png">
+      <DeploymentContent>true</DeploymentContent>
+    </Image>
+    <Image Include="assets\icons\power.png">
+      <DeploymentContent>true</DeploymentContent>
+    </Image>
+    <Image Include="assets\icons\scan-qr-code.png">
+      <DeploymentContent>true</DeploymentContent>
+    </Image>
+    <Image Include="assets\icons\settings.png">
+      <DeploymentContent>true</DeploymentContent>
+    </Image>
+    <Image Include="assets\icons\square-terminal.png">
+      <DeploymentContent>true</DeploymentContent>
+    </Image>
+    <Image Include="assets\icons\store.png">
+      <DeploymentContent>true</DeploymentContent>
+    </Image>
+    <Image Include="assets\icons\wifi.png">
+      <DeploymentContent>true</DeploymentContent>
+    </Image>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include=".gitignore" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
